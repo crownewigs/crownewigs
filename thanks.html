@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070707" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#faf6ee" media="(prefers-color-scheme: light)">
+<link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" type="image/png" href="images/favicon.png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png"><title>Thank You | CROWNEWIGS</title>
+<style>
+:root{--gold:#c8a45a;--gold-light:#f0d995;--cream:#f7f2e8;--muted:#c8c0b1;--black:#070707}
+*{box-sizing:border-box}html,body{min-height:100%;margin:0}
+body{min-height:100vh;background:var(--black);color:var(--cream);font-family:Arial,Helvetica,sans-serif}
+.page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 18px;background:radial-gradient(ellipse at 50% 32%,#211b10 0%,#11100d 32%,#070707 72%)}
+.card{position:relative;width:min(680px,100%);padding:clamp(34px,7vw,68px) clamp(22px,6vw,58px);text-align:center;border:1px solid rgba(200,164,90,.62);background:linear-gradient(145deg,rgba(20,19,16,.96),rgba(7,7,7,.98));box-shadow:0 24px 90px rgba(0,0,0,.65),inset 0 0 45px rgba(200,164,90,.035)}
+.card:before,.card:after{content:"";position:absolute;width:42px;height:42px;pointer-events:none}
+.card:before{top:12px;left:12px;border-top:1px solid var(--gold);border-left:1px solid var(--gold)}
+.card:after{right:12px;bottom:12px;border-right:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+.logo{display:flex;flex-direction:column;align-items:center;margin:0 auto 36px}
+.logo-mark{width:clamp(100px,22vw,136px);height:clamp(100px,22vw,136px);display:flex;align-items:center;justify-content:center;border:1px solid var(--gold-light);outline:1px solid rgba(240,217,149,.35);outline-offset:7px;border-radius:50%;color:var(--gold-light);font:italic 700 clamp(66px,13vw,88px)/1 Georgia,"Times New Roman",serif;text-shadow:0 0 28px rgba(240,217,149,.18);margin-bottom:27px}
+.wordmark{font:700 clamp(23px,5vw,32px)/1.2 Georgia,"Times New Roman",serif;letter-spacing:clamp(4px,1.3vw,8px);padding-left:8px;color:#fff}
+.tagline{margin-top:12px;color:var(--gold-light);font-size:9px;letter-spacing:clamp(2px,.7vw,3.5px);text-transform:uppercase}
+.rule{width:54px;height:1px;background:var(--gold);margin:0 auto 27px}
+.eyebrow{color:var(--gold-light);font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+h1{margin:17px 0 16px;color:#fff;font:400 clamp(34px,7vw,49px)/1.1 Georgia,"Times New Roman",serif}
+p{max-width:490px;margin:0 auto 18px;color:var(--muted);font-size:15px;line-height:1.85}
+.home{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:15px;padding:0 25px;border:1px solid var(--gold);background:var(--gold);color:#090909;text-decoration:none;text-transform:uppercase;font-size:11px;font-weight:800;letter-spacing:1.5px;transition:background .2s,color .2s}
+.home:hover{background:transparent;color:var(--gold-light)}
+.footer{margin-top:35px;color:#777064;font-size:9px;letter-spacing:2.5px;text-transform:uppercase}
+@media(max-width:420px){.logo{margin-bottom:29px}.tagline{line-height:1.7}.card:before,.card:after{width:27px;height:27px}.footer{letter-spacing:1.5px}}
+.logo-img-lg{width:clamp(220px,60vw,340px);height:auto}
+@media(prefers-color-scheme:light){:root{--gold:#a8812f;--gold-light:#7d5d17;--cream:#1a1510;--muted:#4f4538;--black:#faf6ee}
+.page{background:radial-gradient(ellipse at 50% 32%,#fff3d4 0%,#f6ecd6 40%,#faf6ee 80%)}
+.card{background:linear-gradient(145deg,#fffdf8,#f5ecdc);box-shadow:0 24px 80px rgba(80,60,20,.18)}
+h1,.wordmark{color:#1a1510}.footer{color:#8a7f6c}.home{color:#fffdf8}.home:hover{color:var(--gold-light)}}
+</style>
+</head>
+<body>
+<main class="page">
+<section class="card" aria-labelledby="thankYouTitle">
+  <div class="logo" aria-label="CROWNEWIGS logo">
+    <img class="logo-img-lg" src="images/logo-wordmark.png" alt="">
+    
+    <div class="tagline">Look Royal, Feel Beautiful</div>
+  </div>
+  <div class="rule" aria-hidden="true"></div>
+  <div class="eyebrow">Application received</div>
+  <h1 id="thankYouTitle">Thank you, lovely.</h1>
+  <p>Thank you for applying to become a CROWNEWIGS creator. We appreciate your interest in being part of our brand.</p>
+  <p>Our team will review your application and contact you if you are selected for the next steps.</p>
+  <a class="home" href="index.html">Return to CROWNEWIGS</a>
+  <div class="footer">Made with intention · CROWNEWIGS</div>
+</section>
+</main>
+</body>
+</html>

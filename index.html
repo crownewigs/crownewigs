@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light"><meta name="theme-color" content="#070707" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#faf6ee" media="(prefers-color-scheme: light)">
+<link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" type="image/png" href="images/favicon.png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png"><title>CROWNEWIGS · Wigs</title>
+<meta name="description" content="Wigs in pixie, bob, wave, curl and straight styles. Build your bag and send it to us for a quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="creator-bar">As a creator or an influencer, you should scroll directly to the bottom where you can submit an application and we would reach out to you as soon as we can. Thank you so much, lovelies.</div>
+<header class="top">
+  <a class="logo" href="#"><img src="images/logo-wordmark.png" alt="CrowneWigs" class="logo-img"></a>
+  <nav><a href="#shop">Shop</a><a href="#order">How to order</a><a href="#creators">Creators</a></nav>
+  <div class="actions">
+    <button type="button" data-open="saved" class="icon" aria-label="Saved looks"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><b id="savedCount">0</b></button>
+    <button type="button" data-open="bag" class="icon" aria-label="Your bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="bagCount">0</b></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">Premium Hair Collection</div>
+    <h1>Look royal.<br><em>Feel beautiful.</em></h1>
+    <p>Pixie cuts to long deep waves. Pick your texture, colour and lace, then send us your bag for a final price.</p>
+    <a class="btn" href="#shop">Shop the collection</a><a class="btn ghost" href="#creators">Become a creator</a>
+    <div class="trust"><span>100% Human Hair</span><span>Premium Quality</span><span>Fast Delivery</span></div>
+  </div>
+  <div class="hero-art">
+    <img src="images/hero.jpg" alt="Model with long, glossy body-wave hair">
+    <div class="hero-badge" role="img" aria-label="CrowneWigs crest"></div>
+  </div>
+</section>
+
+<section id="shop" class="shop">
+  <div class="shop-head">
+    <h2>The wig wardrobe</h2>
+    <p id="resultCount" aria-live="polite"></p>
+  </div>
+  <form id="filters" class="filters" role="search">
+    <input type="search" name="q" placeholder="Search styles" aria-label="Search styles">
+    <select name="family" aria-label="Texture"><option value="">All textures</option></select>
+    <select name="color" aria-label="Colour"><option value="">Any colour</option></select>
+    <select name="lace" aria-label="Lace type"><option value="">Any lace</option></select>
+    <select name="price" aria-label="Price"><option value="">Any price</option><option value="0-200">Under $200</option><option value="200-300">$200 to $299</option><option value="300-999">$300 and up</option></select>
+    <select name="sort" aria-label="Sort"><option value="">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+    <button type="reset">Reset</button>
+  </form>
+  <div id="grid" class="grid"></div>
+</section>
+
+<section class="checkout">
+  <small>LUXURY, ALL THE WAY THROUGH</small>
+  <h2>A polished checkout for your new signature look.</h2>
+  <p>Build your bag, review your order, and choose your preferred payment method when you are ready to check out.</p>
+  <div class="notice"><strong>Once again lovelies, prices on here are not fixed. Shop your items here, Screenshot your cart and send to our accounts below<br>Tiktok: @crownewigs<br>Email: Crownewigs09@gmail.com<br>our admin would get back to you with the perfect discounted prices.</strong></div>
+  <p><b>TikTok: @crownewigs</b><br><b>Email: Crownewigs09@gmail.com</b></p>
+  <div class="pay"><span>📱<br>Apple Pay</span><span>▣<br>Card</span><span>✉<br>More</span></div>
+</section>
+
+<section id="order" class="order">
+  <h2>How to order</h2>
+  <ol>
+    <li><h3>Build your bag</h3><p>Choose the styles and colours you want.</p></li>
+    <li><h3>Send it to us</h3><p>Copy your bag summary and send it on TikTok or by email.</p></li>
+    <li><h3>Get your price</h3><p>Listed prices are a guide. We confirm the final price before you pay anything.</p></li>
+  </ol>
+  <p class="contact"><a href="https://www.tiktok.com/@crownewigs" target="_blank" rel="noopener">TikTok @crownewigs</a><a href="mailto:Crownewigs09@gmail.com">Crownewigs09@gmail.com</a></p>
+</section>
+
+<section id="creators" class="creators">
+  <div>
+    <p class="welcome">WELCOME LOVELIES</p>
+    <h2>Creator application</h2>
+    <p>Please complete the application below. We will review your submission and contact you if selected. Please provide only information needed to review your application and arrange creator logistics.</p>
+  </div>
+  <div class="form-wrap"><iframe name="hiddenSubmitFrame" id="hiddenSubmitFrame" title="Hidden application response" style="display:none;width:0;height:0;border:0"></iframe>
+
+  <form id="creatorForm" action="https://script.google.com/macros/s/AKfycbyQMQM7g98_-ovGvgJ8wPOZNS4y8UemvXmBR4tna8k8Svfh--x1lXOMRcGqkKbDS5YFVg/exec" method="POST" target="hiddenSubmitFrame">
+    <label>1. First and last name *<input name="name" required placeholder="First and last name"></label>
+    <label>2. Email address *<input name="email" type="email" required placeholder="Email address"></label>
+  <label>3. Home address for shipping *
+  <input name="shipping_street" required placeholder="Street Name" autocomplete="street-address">
+  <input name="shipping_city" required placeholder="City" autocomplete="address-level2">
+  <input name="shipping_state" required placeholder="State" autocomplete="address-level1">
+  <input name="shipping_zip" required placeholder="ZIP Code" autocomplete="postal-code">
+  <input type="hidden" name="shipping_address" id="shippingAddressCombined">
+</label>
+    <label>4. Phone number *<input name="phone" required placeholder="Phone number"></label>
+    <label>5. TikTok username *<input name="tiktok_username" required placeholder="TikTok username"></label>
+
+    <label>6. Preferred payment schedule *
+      <div class="choice">
+        <label><input type="radio" name="salary_frequency" value="Weekly" required> Weekly</label>
+        <label><input type="radio" name="salary_frequency" value="Monthly"> Monthly</label>
+      </div>
+    </label>
+
+    <label>7. Who referred you? *<input name="referred_by" required placeholder="Who referred you?"></label>
+
+    <label>8. Any previous experience? *
+      <div class="choice">
+        <label><input type="radio" name="previous_experience" value="Yes" required> Yes</label>
+        <label><input type="radio" name="previous_experience" value="No"> No</label>
+      </div>
+    </label>
+
+    <label>11. By posting our brand items, you agree to use only approved materials in their original form, give clear credit to our brand, and use them solely for promotional purposes. Do not imply endorsement, share sensitive content, or use our items inappropriately. We reserve the right to revoke usage at any time, and posting signifies your agreement to these terms. *
+      <div class="choice">
+        <label><input type="radio" name="brand_terms_agreement" value="Yes" required> Yes</label>
+        <label><input type="radio" name="brand_terms_agreement" value="No"> No</label>
+      </div>
+    </label>
+
+    <label>12. Why are you the best fit for us? *<textarea name="best_fit" required placeholder="Why are you the best fit for us?"></textarea></label>
+    <label>13. Mention 3 preferred hairs and colors *<textarea name="preferred_hairs_colors" required placeholder="Mention 3 preferred hairs and colors"></textarea></label>
+    <label>14. Do you have any questions? If you do, write it out here.<textarea name="questions" placeholder="Do you have any questions? If you do, write it out here."></textarea></label>
+
+    <p id="applicationStatus" class="application-status" aria-live="polite"></p>
+    <button class="submit" type="submit">Submit application</button>
+  </form></div>
+</section>
+</main>
+
+<footer><span>CrowneWigs</span><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></footer>
+
+<dialog id="drawer" aria-labelledby="drawerTitle">
+  <div class="drawer-head"><h2 id="drawerTitle"></h2><button type="button" id="closeDrawer" aria-label="Close">&times;</button></div>
+  <div id="drawerBody"></div>
+</dialog>
+<script src="app.js"></script>
+<script>
+(function () {
+  const form = document.getElementById("creatorForm");
+  const frame = document.getElementById("hiddenSubmitFrame");
+
+  if (!form || !frame) return;
+
+  let isSubmitting = false;
+  let responseTimeout;
+  form.addEventListener("submit", function () {
+  const street = form.querySelector('[name="shipping_street"]').value.trim();
+  const city = form.querySelector('[name="shipping_city"]').value.trim();
+  const state = form.querySelector('[name="shipping_state"]').value.trim();
+  const zip = form.querySelector('[name="shipping_zip"]').value.trim();
+
+  form.querySelector('[name="shipping_address"]').value =
+    [street, city, state, zip].join(", ");
+});
+
+  // Ignore the iframe's initial blank-page load. Redirect after the form
+  // submission has started and a response has loaded into the iframe.
+  frame.addEventListener("load", function () {
+    if (!isSubmitting) return;
+    isSubmitting = false;
+    clearTimeout(responseTimeout);
+    window.location.href = "./thanks.html";
+  });
+
+  form.addEventListener("submit", function () {
+    const button = form.querySelector(".submit");
+    const status = document.getElementById("applicationStatus");
+
+    isSubmitting = true;
+    button.disabled = true;
+    button.textContent = "Submitting application...";
+
+    if (status) {
+      status.textContent = "Submitting your application. Please keep this page open.";
+      status.setAttribute("role", "status");
+    }
+
+    // Avoid falsely confirming success if the response never arrives.
+    clearTimeout(responseTimeout);
+    responseTimeout = setTimeout(function () {
+      if (!isSubmitting) return;
+      isSubmitting = false;
+      button.disabled = false;
+      button.textContent = "Submit application";
+      if (status) {
+        status.textContent = "We couldn't confirm that your application was submitted. Please check your internet connection and try again.";
+        status.setAttribute("role", "alert");
+      }
+    }, 30000);
+  });
+})();
+</script>
+</body>
+</html>
